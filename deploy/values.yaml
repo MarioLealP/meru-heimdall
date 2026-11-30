@@ -5,6 +5,7 @@
 # pod waits on an image that doesn't exist yet).
 name: heimdall
 owner: mario
+enabled: false # retired (D85): no workload until Charon purges the namespace
 image:
   repository: zot.clockmost.com/meru/heimdall
   digest: sha256:72b63318f1fb4f9f474d76d49d367345f23aa599fd4ad7785391900ec10069c3
